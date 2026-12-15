@@ -26,7 +26,7 @@ services:
         condition: service_healthy
     environment:
       DATABASE_URL: postgresql://a2y:a2y_dev_password@db:5432/a2y_prospeccao
-      AUTH_SECRET: 3e2124f30a1a7133371fc28e6e755d90e8715917427225f651307fe1aa0df2f1
+      AUTH_SECRET: ${AUTH_SECRET:?Set AUTH_SECRET in your local environment}
       NODE_ENV: production
       UPLOAD_DIR: /app/uploads
     ports:
